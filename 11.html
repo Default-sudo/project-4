@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gor Mahia FC - K'Ogalo | Sirkal | Official Fan Page</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f0fff0}
+header{background:#006400;color:white;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+header h1{font-size:20px} header h1 span{color:#ffd700}
+nav a{color:white;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}
+.hero{background:linear-gradient(rgba(0,100,0,.85),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1200');background-size:cover;background-position:center;color:white;text-align:center;padding:80px 20px}
+.hero h2{font-size:40px;margin-bottom:5px}
+.hero h3{color:#ffd700;font-size:22px;margin-bottom:10px}
+.hero p{font-size:17px}
+.hero button{background:#ffd700;border:none;padding:13px 25px;border-radius:25px;font-weight:bold;cursor:pointer;margin:10px 5px;color:#006400}
+.hero button.white{background:white;color:#006400}
+.live{background:#ff0000;color:white;text-align:center;padding:10px;font-weight:bold}
+.stats{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;padding:20px}
+.stat{background:white;padding:20px;border-radius:15px;text-align:center;min-width:130px;box-shadow:0 3px 10px rgba(0,0,0,.1)}
+.stat b{font-size:24px;color:#006400}
+.section{padding:30px 5%}
+.section h2{text-align:center;color:#006400;margin-bottom:20px;font-size:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.1);padding:20px;text-align:center}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:10px}
+.card h3{margin:10px 0 5px;color:#006400}
+.card button{background:#006400;color:white;border:none;padding:10px 20px;border-radius:20px;cursor:pointer;margin-top:10px}
+.fixture{background:white;margin:0 5% 20px;padding:25px;border-radius:15px;text-align:center}
+.fixture h3{color:#006400}
+.fixture .teams{font-size:24px;font-weight:bold;margin:10px 0}
+.buy{background:#ffd700;border:none;padding:12px 25px;border-radius:25px;font-weight:bold;cursor:pointer;margin-top:10px}
+.table-box{background:white;max-width:600px;margin:0 auto;border-radius:15px;overflow:hidden}
+.table-box table{width:100%;border-collapse:collapse}
+.table-box td,.table-box th{padding:12px;border-bottom:1px solid #eee;text-align:left}
+.table-box tr:first-child{background:#006400;color:white}
+.form-box{background:white;max-width:500px;margin:0 auto;padding:25px;border-radius:15px}
+.form-box input,.form-box select{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+.form-box button{width:100%;background:#25D366;color:white;border:none;padding:13px;border-radius:10px;font-weight:bold;cursor:pointer}
+footer{background:#006400;color:white;text-align:center;padding:25px}
+@media(max-width:600px){header{flex-direction:column;gap:10px} .hero h2{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+<h1>GOR MAHIA <span>FC</span></h1>
+<nav>
+<a href="#news">News</a>
+<a href="#fixtures">Fixtures</a>
+<a href="#players">Players</a>
+<a href="#table">Table</a>
+<a href="#join">Join Fans</a>
+</nav>
+</header>
+<div class="live">🔴 LIVE: Gor Mahia 2 - 0 AFC Leopards | 78' | Omondi 45', Odhiambo 67' | SIRKAL!</div>
+<div class="hero">
+<h2>GOR MAHIA FC</h2>
+<h3>K'OGALO • SIRKAL • MAYIENGA • GREEN ARMY</h3>
+<p>Founded 1968 • 20x Kenya Premier League Champions • The Pride of Luo Nation</p>
+<button onclick="document.getElementById('fixtures').scrollIntoView({behavior:'smooth'})">Buy Match Ticket</button>
+<button class="white" onclick="document.getElementById('join').scrollIntoView({behavior:'smooth'})">Join Green Army</button>
+</div>
+<div class="stats">
+<div class="stat"><b>20x</b><br>League Titles</div>
+<div class="stat"><b>1968</b><br>Founded</div>
+<div class="stat"><b>10</b><br>FKF Cups</div>
+<div class="stat"><b>1M+</b><br>Fans Worldwide</div>
+</div>
+<div class="section" id="news">
+<h2>Latest News - K'Ogalo News</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=500"><h3>GOR BEATS LEOPARDS 2-0 IN MAShemeji Derby!</h3><p>Another derby win! Sirkal proves again who is boss in Nairobi. Omondi man of the match.</p><button onclick="readNews('Derby Win')">Read More</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=500"><h3>New Signing: Striker From Tanzania Joins Gor</h3><p>K'Ogalo signs new striker to boost CAF Champions League campaign.</p><button onclick="readNews('New Signing')">Read More</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1459865264687-595d652de67e?w=500"><h3>Gor Mahia To Play CAF Champions League</h3><p>Sirkal returns to Africa! First match vs Al Ahly in Nairobi.</p><button onclick="readNews('CAF')">Read More</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=500"><h3>New Jersey 2026 Out Now!</h3><p>Green and White Home Kit 2026 - Buy now, wear with pride.</p><button onclick="readNews('Jersey')">Buy Jersey</button></div>
+</div>
+</div>
+<div class="section" id="fixtures">
+<h2>Upcoming Fixtures</h2>
+<div class="fixture">
+<h3>NEXT MATCH - KPL</h3>
+<div class="teams">GOR MAHIA vs TUSKER FC</div>
+<p>📅 Sunday, 14 Dec 2026 | 🕒 3:00 PM | 🏟️ Nyayo Stadium, Nairobi</p>
+<p>Ticket: Regular KSh 300 | VIP KSh 1000 | VVIP KSh 3000</p>
+<button class="buy" onclick="buyTicket('Gor vs Tusker')">Buy Ticket - M-Pesa</button>
+</div>
+<div class="fixture">
+<h3>CAF CHAMPIONS LEAGUE</h3>
+<div class="teams">GOR MAHIA vs AL AHLY</div>
+<p>📅 Saturday, 20 Dec 2026 | 🕒 4:00 PM | 🏟️ Nyayo Stadium</p>
+<p>Ticket: Regular KSh 500 | VIP KSh 2000</p>
+<button class="buy" onclick="buyTicket('Gor vs Al Ahly')">Buy Ticket - M-Pesa</button>
+</div>
+</div>
+<div class="section" id="players">
+<h2>Star Players - Sirkal Squad</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=500"><h3>Austin Odhiambo #10</h3><p>Midfielder - Captain, Playmaker</p><p>⭐ Rating: 9.2</p><button onclick="vote('Austin Odhiambo')">Vote as MVP</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500"><h3>Shariff Musa #9</h3><p>Striker - Top Scorer 15 Goals</p><p>⭐ Rating: 9.0</p><button onclick="vote('Shariff Musa')">Vote as MVP</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=500"><h3>Kevin Omondi #7</h3><p>Winger - Fast, Skillful</p><p>⭐ Rating: 8.8</p><button onclick="vote('Kevin Omondi')">Vote as MVP</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=500"><h3>Levin Odhiambo #1</h3><p>Goalkeeper - Wall of Sirkal</p><p>⭐ Rating: 8.9</p><button onclick="vote('Levin Odhiambo')">Vote as MVP</button></div>
+</div>
+<p id="voteMsg" style="text-align:center;margin-top:15px;font-weight:bold;color:#006400"></p>
+</div>
+<div class="section" id="table">
+<h2>KPL Table - Top 5</h2>
+<div class="table-box">
+<table>
+<tr><th>Pos</th><th>Team</th><th>P</th><th>Pts</th></tr>
+<tr><td>1</td><td><b>Gor Mahia 💚</b></td><td>15</td><td><b>38</b></td></tr>
+<tr><td>2</td><td>Tusker</td><td>15</td><td>32</td></tr>
+<tr><td>3</td><td>Kenya Police</td><td>15</td><td>30</td></tr>
+<tr><td>4</td><td>AFC Leopards</td><td>15</td><td>27</td></tr>
+<tr><td>5</td><td>KCB</td><td>15</td><td>25</td></tr>
+</table>
+</div>
+<p style="text-align:center;margin-top:10px">Sirkal on top where we belong! 🏆</p>
+</div>
+<div class="section">
+<h2>Shop - Jerseys & Merch</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=500"><h3>Home Jersey 2026</h3><p>Green / White - Original</p><p><b>KSh 2,500</b></p><button onclick="buyMerch('Home Jersey')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"><h3>Gor Scarf</h3><p>Green Army Scarf</p><p><b>KSh 800</b></p><button onclick="buyMerch('Gor Scarf')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500"><h3>Gor Cap</h3><p>K'Ogalo Cap - Green</p><p><b>KSh 1,000</b></p><button onclick="buyMerch('Gor Cap')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500"><h3>Gor T-Shirt</h3><p>Sirkal T-Shirt</p><p><b>KSh 1,200</b></p><button onclick="buyMerch('Gor T-Shirt')">Buy Now</button></div>
+</div>
+</div>
+<div class="section" id="join">
+<h2>Join Green Army - Official Fans</h2>
+<div class="form-box">
+<input type="text" id="fanName" placeholder="Your Name">
+<input type="text" id="fanPhone" placeholder="Phone / WhatsApp">
+<select id="branch">
+<option>Select Branch</option>
+<option>Nairobi - Green Army</option>
+<option>Kisumu Branch</option>
+<option>Homabay Branch</option>
+<option>Siaya Branch</option>
+<option>Migori Branch</option>
+<option>Diaspora</option>
+</select>
+<button onclick="joinFans()">Join via WhatsApp</button>
+<p id="msg" style="text-align:center;margin-top:10px;color:green"></p>
+</div>
+</div>
+<footer>© 2026 Gor Mahia FC Fan Page - K'Ogalo | Sirkal | Mayienga<br>Green Army Forever 💚 | Gor Mahia - The Pride of Luo Nation</footer>
+<script>
+function readNews(t){alert('📰 '+t+' - Full story coming soon! Stay with Sirkal! 💚');}
+function buyTicket(m){let msg='Hello Gor Mahia! I want ticket for: '+m+'%0AName: %0APhone: ';window.open('https://wa.me/254712345678?text='+msg,'_blank');}
+function buyMerch(item){let msg='Hello Gor Mahia Shop! I want: '+item;window.open('https://wa.me/254712345678?text='+msg,'_blank');}
+function vote(p){document.getElementById('voteMsg').innerText='✅ You voted for '+p+' as MVP! Asante!';alert('You voted for '+p+'!');}
+function joinFans(){
+let n=document.getElementById('fanName').value;
+let ph=document.getElementById('fanPhone').value;
+let b=document.getElementById('branch').value;
+if(!n||!ph){alert('Fill name and phone');return;}
+let msg='Hello Green Army! I want to join Gor Mahia Fans:%0AName: '+n+'%0APhone: '+ph+'%0ABranch: '+b;
+document.getElementById('msg').innerText='Karibu Green Army! Opening WhatsApp...';
+window.open('https://wa.me/254712345678?text='+msg,'_blank');
+}
+</script>
+</body>
+</html>
